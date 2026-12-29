@@ -62,6 +62,6 @@ The dashboard focuses on:
 
 
 ## Dashboard Preview
-![Hospital Patient Overview Dashboard](images/hospital-Patient-Overview-dashboard.png) 
+![Patient Overview Dashboard](images/Patient%20overview%20dashboard1.png)
 
 
