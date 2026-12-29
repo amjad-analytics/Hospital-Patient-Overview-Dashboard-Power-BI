@@ -21,7 +21,7 @@ The dashboard focuses on:
 - **Power BI:** Dashboard development and data visualization.
 - **Power Query:** Data cleaning and transformation.
 - **DAX:** Creating calculated measures and KPIs.
-- **Excel:** Data source.
+- **CSV:** Source data file used for the analysis.
 
 ### DAX Functions Used
 - `CALCULATE`
@@ -57,7 +57,7 @@ The dashboard focuses on:
 ## Project Files
 
 - `Hospital Patient Overview Dashbord.pbix` – Power BI dashboard containing the data model, DAX measures, and interactive visualizations.
-- `Hospital_ER_Data_2021_2023.xlsx` – Original Excel dataset used for the analysis.
+- `Hospital_ER_Data_2021_2023.csv` –  Original CSV dataset used for the analysis.
 
 
 
