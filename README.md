@@ -95,5 +95,10 @@ It highlights the importance of data analysis in understanding patient trends, m
 
 
 
+### Author
+
+Amjad Bashuayah
+
+Linkedin Profile [ press here ](www.linkedin.com/in/amjad-bashuayah-4948a137a)
 
 
