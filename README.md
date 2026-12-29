@@ -67,7 +67,22 @@ The dashboard focuses on:
 
 ## Dashboard Demo
 
-[Watch the Interactive Dashboard Demo](dashboard-demo.mp4)
+[Download Dashboard Demo](https://github.com/amjad-analytics/Hospital-Patient-Overview-Dashboard-Power-BI/raw/refs/heads/main/dashboard-demo.mp4)
+
+
+## Recommendations
+
+Based on the dashboard analysis, the following recommendations are suggested:
+
+1. **Reduce Patient Waiting Time:** In 2023, the average waiting time was the highest compared to 2021 and 2022, reaching 40.33 minutes. The hospital should look into the reasons for longer waiting times and work on improving patient service speed.
+
+2. **Improve Patient Satisfaction:** The average patient satisfaction score was 6.54 out of 10. The hospital should identify areas where patient services can be improved to provide a better patient experience.
+
+3. **Monitor Admission Trends:** The admission rate was 50.23%. Comparing admission patterns across 2021, 2022, and 2023 can help the hospital understand changes in patient admissions and plan its resources.
+
+4. **Improve Resource Allocation:** Patient referrals and demographics should be reviewed across different years to understand patient needs and distribute hospital resources more effectively.
+
+5. **Monitor Patient Volume:** The dashboard includes data for 645 patients. Tracking patient numbers and demographic changes can help the hospital plan its services and make better decisions.
 
 
 
