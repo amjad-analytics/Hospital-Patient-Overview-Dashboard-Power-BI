@@ -65,6 +65,13 @@ The dashboard focuses on:
 ![Patient Overview Dashboard](images/Patient%20overview%20dashboard1.png)
 
 
+## Dashboard Demo
+
+[Watch the Interactive Dashboard Demo](YOUR_VIDEO_LINK)
+
+
+
+
 ## Conclusion
 
 This project demonstrates the use of Power BI to transform hospital patient data into meaningful insights through interactive visualizations and KPI tracking.
