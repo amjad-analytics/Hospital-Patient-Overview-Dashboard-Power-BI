@@ -67,7 +67,7 @@ The dashboard focuses on:
 
 ## Dashboard Demo
 
-[Watch the Interactive Dashboard Demo](YOUR_VIDEO_LINK)
+[Watch the Interactive Dashboard Demo](dashboard-demo.mp4)
 
 
 
