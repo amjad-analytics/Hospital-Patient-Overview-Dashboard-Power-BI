@@ -65,3 +65,13 @@ The dashboard focuses on:
 ![Patient Overview Dashboard](images/Patient%20overview%20dashboard1.png)
 
 
+## Conclusion
+
+This project demonstrates the use of Power BI to transform hospital patient data into meaningful insights through interactive visualizations and KPI tracking.
+
+It highlights the importance of data analysis in understanding patient trends, monitoring hospital performance, and supporting data-driven decision-making.
+
+
+
+
+
